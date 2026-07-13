@@ -1,0 +1,6 @@
+{
+  "name": "DLS Tournament Management & Payment Dashboard",
+  "description": "An interactive dashboard for registering teams, simulating secure fee checkouts, verifying rosters, and tracking tournament bracket matches for Dream League Soccer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
